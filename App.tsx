@@ -1,17 +1,12 @@
 import React from 'react';
-import {
-  SafeAreaView,
-  StatusBar,
-  StyleSheet,
-  Text,
-  View,
-} from 'react-native';
+import {SafeAreaView, StatusBar, StyleSheet, Text, View} from 'react-native';
+import {HomeScreen} from './src/screens';
 
 function App() {
   return (
     <SafeAreaView style={styles.container}>
       <StatusBar barStyle="dark-content" />
-      
+
       {/* Header */}
       <View style={styles.header}>
         <Text style={styles.title}>Welcome to CPAN 213</Text>
@@ -31,6 +26,11 @@ function App() {
           <Text style={styles.goal}>• Build cross-platform mobile apps</Text>
           <Text style={styles.goal}>• Master state management with Redux</Text>
           <Text style={styles.goal}>• Deploy apps to app stores</Text>
+        </View>
+
+        {/* HomeScreen Component */}
+        <View style={{flex: 1, marginTop: 20}}>
+          <HomeScreen />
         </View>
       </View>
     </SafeAreaView>
@@ -82,7 +82,7 @@ const styles = StyleSheet.create({
     borderRadius: 10,
     elevation: 2,
     shadowColor: '#000',
-    shadowOffset: { width: 0, height: 2 },
+    shadowOffset: {width: 0, height: 2},
     shadowOpacity: 0.1,
     shadowRadius: 2,
   },

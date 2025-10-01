@@ -1,34 +1,33 @@
 # System Specs
 
-Host Name:                 MSI
-OS Name:                   Microsoft Windows 11 Home
-OS Version:                10.0.22631 N/A Build 22631
-OS Manufacturer:           Microsoft Corporation
-OS Configuration:          Standalone Workstation
-OS Build Type:             Multiprocessor Free
-Original Install Date:     2023-10-18, 6:21:35 PM
-System Boot Time:          2025-09-18, 9:09:09 AM
-System Manufacturer:       Micro-Star International Co., Ltd.
-System Model:              Katana GF66 11UC
-System Type:               x64-based PC
-Processor(s):              1 Processor(s) Installed.
-                           [01]: Intel64 Family 6 Model 141 Stepping 1 GenuineIntel ~2688 Mhz
-BIOS Version:              American Megatrends International, LLC. E1582IMS.315, 2023-07-06
-Windows Directory:         C:\WINDOWS
-System Directory:          C:\WINDOWS\system32
-Boot Device:               \Device\HarddiskVolume1
-System Locale:             en-us;English (United States)
-Input Locale:              en-us;English (United States)
-Time Zone:                 (UTC-05:00) Eastern Time (US & Canada)
-Total Physical Memory:     7,894 MB
+Host Name: MSI
+OS Name: Microsoft Windows 11 Home
+OS Version: 10.0.22631 N/A Build 22631
+OS Manufacturer: Microsoft Corporation
+OS Configuration: Standalone Workstation
+OS Build Type: Multiprocessor Free
+Original Install Date: 2023-10-18, 6:21:35 PM
+System Boot Time: 2025-09-18, 9:09:09 AM
+System Manufacturer: Micro-Star International Co., Ltd.
+System Model: Katana GF66 11UC
+System Type: x64-based PC
+Processor(s): 1 Processor(s) Installed.
+[01]: Intel64 Family 6 Model 141 Stepping 1 GenuineIntel ~2688 Mhz
+BIOS Version: American Megatrends International, LLC. E1582IMS.315, 2023-07-06
+Windows Directory: C:\WINDOWS
+System Directory: C:\WINDOWS\system32
+Boot Device: \Device\HarddiskVolume1
+System Locale: en-us;English (United States)
+Input Locale: en-us;English (United States)
+Time Zone: (UTC-05:00) Eastern Time (US & Canada)
+Total Physical Memory: 7,894 MB
 Available Physical Memory: 590 MB
-Virtual Memory: Max Size:  22,528 MB
+Virtual Memory: Max Size: 22,528 MB
 Virtual Memory: Available: 3,478 MB
-Virtual Memory: In Use:    19,050 MB
-Page File Location(s):     C:\pagefile.sys
-Domain:                    WORKGROUP
-Logon Server:              \\MSI
-
+Virtual Memory: In Use: 19,050 MB
+Page File Location(s): C:\pagefile.sys
+Domain: WORKGROUP
+Logon Server: \\MSI
 
 # Software Versions
 
@@ -53,11 +52,9 @@ GC: G1 Young Generation, G1 Concurrent GC, G1 Old Generation
 Memory: 2048M
 Cores: 12
 Registry:
-  ide.experimental.ui=true
+ide.experimental.ui=true
 
 Android NDK: 29.0.14033849
-
-
 
 #Time taken for each step
 
